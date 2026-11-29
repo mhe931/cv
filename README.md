@@ -51,6 +51,12 @@ Data and AI professional with 12+ years of experience across data engineering, B
 - **MSc, Computing Sciences — University of Vaasa** (2025 — Present)
 - **MA, IT Entrepreneurship — University of Tehran** (2018), ranked 1st in class, GPA 18.15/20
 
+## Languages
+
+- **English:** Professional working proficiency.
+- **Persian:** Native.
+- **Finnish:** Elementary; completed more than 15 academic credits of university Finnish language coursework.
+
 ## Live CV
 
 https://mhe931.github.io/cv/
